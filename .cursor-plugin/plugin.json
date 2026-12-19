@@ -1,7 +1,7 @@
 {
   "name": "sharedtree",
   "displayName": "SharedTree",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "One private memory that all your AI assistants share.",
   "author": {
     "name": "SharedTree",
