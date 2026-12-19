@@ -36,15 +36,12 @@ registers itself, so there is no client ID, secret or API key to set. You can di
 
 ## What agents can do
 
-| Category | Tools                                                                                                      |
-| -------- | ---------------------------------------------------------------------------------------------------------- |
-| Read     | `search` your memory, `fetch` an article, list `backlinks`, list your `trees`                              |
-| Write    | `create_article`, `update_article` with small edits, `forget` (permanent, so agents confirm first)         |
-| Export   | `export` your whole Tree as Markdown and JSON                                                              |
-| Guidance | `propose_guidance` and `propose_tree_settings`, which change nothing until you approve them on the website |
+Search and read your memory, save and edit articles, forget (restorable for 30 days; agents confirm first), export, and
+propose guidance changes you approve on the website. The server is the source of truth for tools; see the
+[API reference](https://sharedtree.com/docs/api).
 
-The server is the source of truth for tool names and schemas; the
-[API reference](https://sharedtree.com/docs/api) lists them all.
+Skills in `skills/` tell agents when to recall from your Tree, how to write to it, and how to split, organize or audit
+it. Each one loads its full steps from the server's `how_to` tool.
 
 ## Notes
 
@@ -55,11 +52,8 @@ The server is the source of truth for tool names and schemas; the
 
 ## Links
 
-- Website: https://sharedtree.com
-- Connect guides: https://sharedtree.com/connect
-- Privacy: https://sharedtree.com/privacy
-- Terms: https://sharedtree.com/terms
-- Support: support@sharedtree.com
+[Website](https://sharedtree.com), [connect guides](https://sharedtree.com/connect),
+[privacy](https://sharedtree.com/privacy), [terms](https://sharedtree.com/terms), support@sharedtree.com.
 
 ## License
 
